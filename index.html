@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>JavaScript Exercises Dashboard</title>
+<style>
+body { font-family: Arial; padding: 20px; }
+button { padding: 10px 20px; margin: 5px; cursor: pointer; background-color: #4CAF50; color: white; border: none; border-radius: 5px; }
+button:hover { background-color: #45a049; }
+#output { margin-top: 20px; padding: 15px; border: 1px solid #ccc; background: #f9f9f9; border-radius: 5px; }
+</style>
+</head>
+<body>
+
+<h1>JavaScript Exercises Dashboard</h1>
+<p>Click a button to run the exercises and display results:</p>
+
+<!-- Buttons for exercise groups -->
+<button onclick="runConditionals()">Conditionals (A1–A8)</button>
+<button onclick="runLoops()">Loops (A9–A16)</button>
+
+<!-- Include loops.js -->
+<script src="loops.js"></script>
+<button onclick="runSwitches()">Switches (A17–A20)</button>
+
+<!-- Include switch.js -->
+<script src="switch.js"></script>
+<button onclick="runFunctionsB1toB5()">Functions B1–B5</button>
+
+<!-- Include functions.js -->
+<script src="functions.js"></script>
+<button onclick="runFunctionsB6toB10()">Functions B6–B10</button>
+
+<!-- Include functionsB6toB10.js -->
+<script src="functionsB6toB10.js"></script>
+<button onclick="runObjectsC1toC5()">Objects & Arrays C1–C5</button>
+
+<!-- Include objectsArrays.js -->
+<script src="objectsArrays.js"></script>
+<button onclick="runArraysC6toC10()">Arrays C6–C10</button>
+
+<!-- Include objectsArraysC6toC10.js -->
+<script src="objectsArraysC6toC10.js"></script>
+<div id="output"></div>
+
+<!-- Link to JavaScript file -->
+<script src="conditionals.js"></script>
+
+</body>
+</html>
